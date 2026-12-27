@@ -15,6 +15,46 @@
     window.addEventListener('scroll', onScroll, { passive: true });
   }
 
+  /* ------------------------------------------------------------- navigation -- */
+
+  var navToggle = document.querySelector('.nav-toggle');
+  var primaryNav = document.getElementById('primary-navigation');
+  if (header && navToggle && primaryNav) {
+    var mobileNav = window.matchMedia('(max-width: 1099px)');
+
+    function closeMenu() {
+      header.classList.remove('is-menu-open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.setAttribute('aria-label', 'Open navigation');
+    }
+
+    function syncMenuMode() {
+      var isMobile = mobileNav.matches;
+      header.classList.toggle('has-mobile-nav', isMobile);
+      if (!isMobile) closeMenu();
+    }
+
+    syncMenuMode();
+    mobileNav.addEventListener('change', syncMenuMode);
+
+    navToggle.addEventListener('click', function () {
+      var isOpen = header.classList.toggle('is-menu-open');
+      navToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      navToggle.setAttribute('aria-label', isOpen ? 'Close navigation' : 'Open navigation');
+    });
+
+    primaryNav.addEventListener('click', function (event) {
+      if (event.target.closest('a') && mobileNav.matches) closeMenu();
+    });
+
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && header.classList.contains('is-menu-open')) {
+        closeMenu();
+        navToggle.focus();
+      }
+    });
+  }
+
   /* ------------------------------------------------------------- form -- */
 
   var form = document.getElementById('pilot-evaluation-form');

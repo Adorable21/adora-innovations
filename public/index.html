@@ -37,94 +37,145 @@
 
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand" href="/" aria-label="Nerqovia by Adora Innovations home">
+    <a class="brand" href="#home" aria-label="Nerqovia by Adora Innovations home">
       <img src="/assets/logo-mark-2x.png"
            srcset="/assets/logo-mark-1x.png 1x, /assets/logo-mark-2x.png 2x, /assets/logo-mark-3x.png 3x"
            alt="" width="36" height="31" decoding="async" fetchpriority="high">
       <span class="brand-name"><b>Nerqovia</b><span class="brand-parent">by Adora Innovations</span></span>
     </a>
-    <a class="btn btn-sm" href="#pilot">Request a Pilot Evaluation</a>
+    <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+      </svg>
+      <span>Menu</span>
+    </button>
+    <nav class="primary-nav" id="primary-navigation" aria-label="Primary navigation">
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#product-demo">See It in Action</a></li>
+        <li><a href="sample-report.html">Sample Report</a></li>
+        <li><a href="#data-handling">Data Handling</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#pilot">Contact</a></li>
+        <li><a class="btn btn-sm nav-cta" href="#pilot">Request a Pilot Evaluation</a></li>
+      </ul>
+    </nav>
   </div>
 </header>
 
 <main id="main">
 
   <!-- Section 1 — Headline -->
-  <section class="hero">
+  <section class="hero" id="home">
     <div class="wrap hero-grid">
       <div class="hero-copy">
         <p class="eyebrow">Commercial Intelligence for Supplier Quotation Evaluation</p>
-        <h1>Make better-informed procurement decisions.</h1>
-        <p class="product-tagline">Turn messy supplier quotations into a decision you can defend.</p>
-        <p class="lede">Nerqovia helps procurement teams organise and compare supplier quotations, identify commercial differences, and uncover missing information before making purchasing decisions.</p>
+        <h1>Make better supplier decisions with clearer quotation intelligence.</h1>
+        <p class="lede">Nerqovia helps procurement teams compare supplier quotations, identify missing information, uncover commercial risks and make better-informed purchasing decisions.</p>
         <div class="hero-actions">
           <a class="btn btn-lg" href="#pilot">Request a Pilot Evaluation</a>
-          <a class="btn-ghost" href="#how-it-works">See How It Works</a>
+          <a class="btn-ghost" href="sample-report.html">View a Sample Report</a>
         </div>
       </div>
 
-      <div class="hero-visual">
-        <div class="report-card">
-          <div class="report-head">
-            <span class="report-dot"></span>
-            <span class="report-title">Supplier quotation comparison</span>
-          </div>
-          <div class="demo-label">Synthetic example — illustrative data</div>
-          <div class="comparison-table" role="table" aria-label="Synthetic supplier quotation comparison">
-            <div class="comparison-row comparison-head" role="row">
-              <span role="columnheader">Commercial detail</span>
-              <span role="columnheader">Supplier A</span>
-              <span role="columnheader">Supplier B</span>
-            </div>
-            <div class="comparison-row" role="row">
-              <span class="comparison-term" role="rowheader">Quoted price</span>
-              <span role="cell">£4,800</span>
-              <span role="cell">£5,250</span>
-            </div>
-            <div class="comparison-row" role="row">
-              <span class="comparison-term" role="rowheader">Delivery</span>
-              <span role="cell">4 weeks</span>
-              <span role="cell">6 weeks</span>
-            </div>
-            <div class="comparison-row" role="row">
-              <span class="comparison-term" role="rowheader">Payment terms</span>
-              <span role="cell">30 days</span>
-              <span role="cell">50% upfront</span>
-            </div>
-            <div class="comparison-row" role="row">
-              <span class="comparison-term" role="rowheader">Missing information</span>
-              <span role="cell">Freight cost</span>
-              <span role="cell">Delivery location</span>
-            </div>
-          </div>
-          <div class="demo-observations">
-            <h3>Items to clarify</h3>
-            <ul>
-              <li><strong>Potential commercial risk:</strong> freight charges are not specified for Supplier A.</li>
-              <li><strong>Supplier questions:</strong> Please confirm freight costs and the delivery location covered by your offer.</li>
-            </ul>
-          </div>
-        </div>
-        <p class="visual-caption">Synthetic example — illustrative data</p>
+      <figure class="hero-visual">
+        <img src="/assets/hero-boardroom-brief.png"
+             alt="Conceptual procurement review meeting with business managers viewing a Nerqovia Commercial Intelligence Brief presentation"
+             width="763" height="507" fetchpriority="high" decoding="async">
+        <figcaption>Conceptual presentation visual — not a screenshot of the Nerqovia application or actual supplier data.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Synthesia introduction video -->
+  <section class="intro-video" aria-labelledby="meet-nerqovia-heading">
+    <div class="wrap">
+      <div class="intro-video-heading">
+        <p class="section-label">Product introduction</p>
+        <h2 id="meet-nerqovia-heading">Meet Nerqovia</h2>
+        <p class="section-lede">This short introduction presents Nerqovia and the value it brings to supplier quotation review.</p>
+      </div>
+      <div class="intro-video-frame">
+        <iframe
+          src="https://drive.google.com/file/d/18tqEazuWoEnoi4tLAuhtOb1Z_NXWfoga/preview"
+          title="Meet Nerqovia introduction video"
+          loading="lazy"
+          allow="autoplay; encrypted-media; picture-in-picture"
+          allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product demonstration -->
+  <section class="product-demo" id="product-demo" aria-labelledby="product-demo-heading">
+    <div class="wrap">
+      <p class="section-label">Product demonstration</p>
+      <h2 id="product-demo-heading">See Nerqovia in Action</h2>
+      <p class="section-lede">See how Nerqovia helps procurement teams organise supplier quotations, compare commercial details, identify missing information and review a structured Commercial Intelligence Brief.</p>
+      <div class="demo-video-frame">
+        <video class="demo-video" controls playsinline preload="metadata" aria-label="Nerqovia product demonstration">
+          <source src="/assets/Nerqovia%20Video.mp4" type="video/mp4">
+          Your browser does not support HTML5 video.
+          <a href="/assets/Nerqovia%20Video.mp4" download>Download the Nerqovia product demonstration video</a>.
+        </video>
+      </div>
+      <p class="video-fallback">Having trouble playing the video? <a href="/assets/Nerqovia%20Video.mp4" download>Download the product demonstration</a> or contact <a href="mailto:esther@adorainnovations.com">esther@adorainnovations.com</a>.</p>
+      <p class="demo-cta"><a class="btn btn-lg" href="#pilot">Request a Pilot Evaluation</a></p>
+      <div class="demo-process">
+        <h3>From supplier quotations to clearer commercial insights.</h3>
+        <ol class="demo-stages">
+          <li><span>1</span>Upload supplier quotations.</li>
+          <li><span>2</span>Organise and compare available information.</li>
+          <li><span>3</span>Identify commercial differences and missing information.</li>
+          <li><span>4</span>Review the Commercial Intelligence Brief.</li>
+        </ol>
       </div>
     </div>
   </section>
 
   <!-- Section 2 — The Problem -->
   <section class="problem">
-    <div class="wrap">
-      <p class="section-label">The problem</p>
-      <div class="statements">
-        <p>Evaluating supplier quotations can involve bringing together information presented in different formats and levels of detail.</p>
-        <ul class="problem-list">
-          <li>Comparing different quotation formats.</li>
-          <li>Reconciling prices and quantities.</li>
-          <li>Reviewing delivery and payment terms.</li>
-          <li>Identifying missing information.</li>
-          <li>Preparing commercial comparisons for decision-makers.</li>
-        </ul>
-        <p class="statement-punch">The work can be detailed. A clear, structured comparison helps teams review the information and discuss the next steps.</p>
+    <div class="wrap problem-layout">
+      <div class="problem-content">
+        <p class="section-label">The problem</p>
+        <h2>Comparing supplier quotations shouldn&rsquo;t be a guessing game.</h2>
+        <div class="problem-grid">
+          <article class="problem-card">
+            <span class="problem-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="5" y="3" width="14" height="18" rx="2"></rect>
+                <path d="M9 8h6M9 12h6M9 16h4"></path>
+              </svg>
+            </span>
+            <p>Different quotation formats make comparisons difficult, especially when reconciling prices and quantities.</p>
+          </article>
+          <article class="problem-card">
+            <span class="problem-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 3h7l5 5v6M7 3v18h7"></path>
+                <path d="M14 3v5h5M17 17v.01M17 20v-1"></path>
+              </svg>
+            </span>
+            <p>Important commercial information may be missing.</p>
+          </article>
+          <article class="problem-card">
+            <span class="problem-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="4" width="16" height="16" rx="3"></rect>
+                <path d="M8 9h8M8 13h3m2 0h3M8 17h2m3 0h3"></path>
+              </svg>
+            </span>
+            <p>Differences in delivery, payment terms and other conditions can complicate purchasing decisions.</p>
+          </article>
+        </div>
+        <p class="statement-punch">A clear, structured comparison helps teams review the information and discuss the next steps.</p>
       </div>
+      <figure class="section-photo problem-photo">
+        <img src="/assets/procurement-manager-concerned.png"
+             alt="Procurement manager reviewing a supplier quotation with a concerned expression"
+             width="763" height="507" loading="lazy" decoding="async">
+      </figure>
     </div>
   </section>
 
@@ -156,29 +207,63 @@
 
   <!-- Section 3 — The Solution -->
   <section class="solution">
-    <div class="wrap">
-      <p class="section-label">The solution</p>
-      <div class="statements">
-        <p>Nerqovia helps procurement teams turn multiple supplier quotations into structured commercial intelligence.</p>
+    <div class="wrap solution-layout">
+      <div class="solution-content">
+        <p class="section-label">The solution</p>
+        <h2 class="solution-heading">More than quotation comparison. Clearer commercial intelligence.</h2>
+        <div class="statements">
+          <p>Nerqovia helps procurement teams turn multiple supplier quotations into structured commercial intelligence.</p>
+        </div>
+        <div class="deliverables">
+          <article class="deliverable">
+            <span class="deliverable-num">01</span>
+            <h3>Structured Supplier Quotation Analysis</h3>
+            <p>Organise and compare supplier quotations, making prices, terms and differences easier to evaluate.</p>
+          </article>
+          <article class="deliverable">
+            <span class="deliverable-num">02</span>
+            <h3>Commercial Risk and Opportunity Insights</h3>
+            <p>Identify missing information, pricing differences, potential commercial risks and areas requiring supplier clarification or negotiation.</p>
+          </article>
+          <article class="deliverable">
+            <span class="deliverable-num">03</span>
+            <h3>Commercial Intelligence Brief</h3>
+            <p>Bring the findings together in a structured report that supports better-informed purchasing decisions.</p>
+          </article>
+        </div>
+        <p class="decision-note">Nerqovia supports evaluation; the procurement team retains final decision-making authority.</p>
       </div>
-      <div class="deliverables">
-        <article class="deliverable">
-          <span class="deliverable-num">01</span>
-          <h3>Structured Supplier Quotation Analysis</h3>
-          <p>Organise and compare supplier quotations, making prices, terms and differences easier to evaluate.</p>
-        </article>
-        <article class="deliverable">
-          <span class="deliverable-num">02</span>
-          <h3>Commercial Risk and Opportunity Insights</h3>
-          <p>Identify missing information, pricing differences, potential commercial risks and areas requiring supplier clarification or negotiation.</p>
-        </article>
-        <article class="deliverable">
-          <span class="deliverable-num">03</span>
-          <h3>Commercial Intelligence Brief</h3>
-          <p>Bring the findings together in a structured report that supports better-informed purchasing decisions.</p>
-        </article>
+      <figure class="section-photo solution-photo">
+        <img src="/assets/procurement-manager-confident.png"
+             alt="The same procurement manager now smiling confidently after reviewing supplier quotations"
+             width="763" height="507" loading="lazy" decoding="async">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Sample report promotion -->
+  <section class="sample-report-promo" aria-labelledby="sample-report-promo-heading">
+    <div class="wrap sample-report-promo-layout">
+      <div class="sample-report-promo-copy">
+        <p class="section-label">Sample report</p>
+        <h2 id="sample-report-promo-heading">See the Intelligence Behind Better Procurement Decisions</h2>
+        <p>Explore a sample Nerqovia Commercial Intelligence Report and see how supplier quotations are evaluated, compared and translated into actionable commercial insights.</p>
+        <div class="sample-report-promo-actions">
+          <a class="btn btn-lg" href="sample-report.html">View Sample Report</a>
+          <a class="btn btn-lg sample-report-download" href="assets/Nerqovia%20Illustrative%20Procurement%20Intelligence%20Report.pdf" download="Nerqovia Illustrative Procurement Intelligence Report.pdf">Download Sample Report</a>
+        </div>
+        <p class="sample-report-promo-disclaimer">Illustrative report using fictional supplier and quotation data.</p>
       </div>
-      <p class="decision-note">Nerqovia supports evaluation; the procurement team retains final decision-making authority.</p>
+      <div class="sample-report-cover-preview" aria-label="Nerqovia Procurement Intelligence Report cover preview">
+        <div class="sample-report-cover-sheet">
+          <p class="sample-report-cover-brand">NERQOVIA</p>
+          <p class="sample-report-cover-label">PROCUREMENT INTELLIGENCE REPORT</p>
+          <h3>Supplier quotation evaluation</h3>
+          <p class="sample-report-cover-product">Refined white granulated sugar</p>
+          <span class="sample-report-cover-rule" aria-hidden="true"></span>
+          <span class="sample-report-cover-tag">ILLUSTRATIVE CASE STUDY</span>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -186,48 +271,35 @@
   <section class="steps" id="how-it-works">
     <div class="wrap">
       <p class="section-label">How it works</p>
-      <h2>Nerqovia works in three simple steps</h2>
-      <p class="section-lede">A structured way to review supplier offers and the information they contain.</p>
+      <h2>From supplier quotations to clearer commercial decisions.</h2>
       <ol class="step-list">
         <li class="step">
-          <span class="step-num">1</span>
+          <span class="step-num">01</span>
           <h3>Upload Supplier Quotations</h3>
-          <p>Upload the supplier quotation documents supported by the current product.</p>
+          <p>Upload supported supplier quotation documents.</p>
         </li>
         <li class="step">
-          <span class="step-num">2</span>
+          <span class="step-num">02</span>
           <h3>Analyse and Compare</h3>
-          <p>Nerqovia extracts and organises available information to help compare supplier offers and identify differences and gaps.</p>
+          <p>Nerqovia organises available information and highlights differences and missing details.</p>
         </li>
         <li class="step">
-          <span class="step-num">3</span>
+          <span class="step-num">03</span>
           <h3>Review Your Commercial Intelligence Brief</h3>
-          <p>Review the structured findings, commercial observations and supplier clarification points.</p>
+          <p>Review structured findings to support better-informed purchasing decisions.</p>
         </li>
       </ol>
     </div>
   </section>
 
-  <!-- Product demonstration -->
-  <section class="product-demo">
-    <div class="wrap">
-      <p class="section-label">One-minute product demonstration</p>
-      <h2>See Nerqovia in Action</h2>
-      <p class="section-lede">Discover how Nerqovia helps procurement teams turn multiple supplier quotations into structured commercial intelligence.</p>
-      <video class="demo-video" controls playsinline preload="metadata" width="1920" height="1072" aria-label="Nerqovia one-minute product demonstration">
-        <source src="/assets/procureiq-demo.mp4" type="video/mp4">
-        Your browser does not support HTML5 video.
-        <a href="/assets/procureiq-demo.mp4" download>Download the Nerqovia demonstration video</a>.
-      </video>
-      <p class="video-fallback">Having trouble playing the video? <a href="/assets/procureiq-demo.mp4" download>Download the one-minute demonstration</a> or contact <a href="mailto:esther@adorainnovations.com">esther@adorainnovations.com</a>.</p>
-      <div class="demo-process">
-        <h3>From supplier quotations to clearer commercial insights.</h3>
-        <ol class="demo-stages">
-          <li><span>1</span>Upload supplier quotations.</li>
-          <li><span>2</span>Organise and compare available information.</li>
-          <li><span>3</span>Identify commercial differences and missing information.</li>
-          <li><span>4</span>Review the Commercial Intelligence Brief.</li>
-        </ol>
+  <!-- About Adora Innovations -->
+  <section class="about-adora" id="about" aria-labelledby="about-adora-heading">
+    <div class="wrap about-adora-inner">
+      <div class="about-adora-copy">
+        <p class="section-label">About Adora Innovations</p>
+        <h2 id="about-adora-heading">Building Practical Technology for Better Business Decisions</h2>
+        <p class="section-lede">Adora Innovations is a technology company focused on developing practical digital solutions to address real business challenges. Through Nerqovia, we are exploring how commercial intelligence can help procurement teams evaluate supplier quotations, identify important differences and make better-informed purchasing decisions.</p>
+        <p class="about-mission"><strong>Our mission</strong> is to build practical technology that helps businesses work smarter, make informed decisions and solve everyday operational challenges.</p>
       </div>
     </div>
   </section>
@@ -241,26 +313,20 @@
                alt="Esther Emoedume, Founder of Adora Innovations"
                width="768" height="1024" loading="lazy" decoding="async">
           <figcaption class="founder-sign">
-            <strong>Esther Emoedume</strong>
-            <span>Founder, Adora Innovations</span>
+            <strong>Esther Adorable Emoedume</strong>
+            <span>Founder &amp; CEO, Adora Innovations</span>
           </figcaption>
         </figure>
 
         <div class="founder-story">
           <p class="section-label">Founder story</p>
-          <h2>Why I Built Nerqovia</h2>
+          <h2>Why I Started Adora Innovations</h2>
           <div class="founder-story-copy">
-            <p>Before founding Adora Innovations, I worked as an executive assistant. I had a front row seat to how businesses operate, how decisions are made, how teams coordinate and how much time is lost to repetitive manual processes.</p>
-            <p>One thing became increasingly clear to me which is many important business workflows still depend on people manually collecting, organizing and comparing information.</p>
-            <p>Procurement is one example.</p>
-            <p>Comparing supplier quotations can mean working through different document formats, reconciling prices, checking specifications, reviewing delivery and payment terms, identifying hidden costs and understanding supplier risks.</p>
-            <p>Procurement teams can spend hours building comparison tables from scratch, often repeating the same work with every purchasing exercise.</p>
-            <p>I became interested in how AI could help make these workflows more structured, efficient and easier to evaluate.</p>
-            <p>That thinking led to Nerqovia.</p>
-            <p>I am building Nerqovia to help procurement teams organize supplier quotations, identify commercial differences and gaps, and produce structured intelligence that supports better-informed purchasing decisions.</p>
-            <p>My perspective comes from observing business operations from the inside, listening to professionals who experience these challenges and building technology around problems that deserve better solutions.</p>
+            <p>Before starting Adora Innovations, I worked as an executive assistant and saw how teams coordinate, make decisions and spend time on repetitive manual processes. I became interested in building practical technology around the everyday business problems behind that work.</p>
+            <p>Procurement is one example. Comparing supplier quotations can involve different document formats, prices, specifications, delivery terms and payment conditions. That work led me to explore how AI could help make quotation evaluation more structured, and to begin developing Nerqovia.</p>
+            <p>Nerqovia is being developed to help procurement teams organise supplier quotations, identify commercial differences and gaps, and review structured information to support purchasing decisions.</p>
+            <p>Building an early-stage technology company is an ongoing process of testing ideas, learning and making improvements. I am listening to procurement professionals and business leaders so I can better understand their needs and keep refining the product.</p>
           </div>
-          <p class="founder-validation">Developed with insights and validation from conversations with procurement professionals and business leaders.</p>
         </div>
       </div>
 
@@ -273,15 +339,71 @@
 
   <!-- Initial markets -->
   <section class="industries">
-    <div class="wrap">
-      <p class="section-label">Initial markets being explored</p>
-      <h2>Exploring pilot evaluations across relevant industries</h2>
-      <p class="section-lede">We are initially exploring Nerqovia pilot evaluations with businesses in these sectors. The product is being refined through evaluation and feedback.</p>
+    <div class="wrap industries-layout">
+      <div class="industries-intro">
+        <p class="section-label">Initial markets being explored</p>
+        <h2>Exploring pilot evaluations across relevant industries</h2>
+        <p class="section-lede">We are initially exploring Nerqovia pilot evaluations with businesses in these sectors. The product is being refined through evaluation and feedback.</p>
+      </div>
+      <figure class="industries-photo">
+        <img src="/assets/industries-manufacturing.png"
+             alt="Food and beverage manufacturing line with processing and packaging operations"
+             width="763" height="507" loading="lazy" decoding="async">
+      </figure>
       <ul class="industry-list">
         <li>FMCG</li>
         <li>Food processing and manufacturing</li>
         <li>Packaging businesses</li>
       </ul>
+    </div>
+  </section>
+
+  <!-- Data handling and confidentiality -->
+  <section class="data-handling" id="data-handling" aria-labelledby="data-handling-heading">
+    <div class="wrap">
+      <div class="data-handling-intro">
+        <p class="section-label">Data handling and confidentiality</p>
+        <h2 id="data-handling-heading">Your Commercial Information Deserves Careful Handling</h2>
+        <p class="section-lede">We understand that supplier quotations contain commercially sensitive business information. Nerqovia is designed with document-handling safeguards to support responsible evaluation.</p>
+      </div>
+      <div class="data-handling-grid">
+        <article class="data-handling-card">
+          <span class="data-handling-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M12 7v5l3 2"></path>
+            </svg>
+          </span>
+          <h3>30-Day Automatic Deletion</h3>
+          <p>Uploaded quotation documents, extracted information and generated reports are automatically deleted after 30 days. No client work remains stored on the Nerqovia server after this period.</p>
+        </article>
+        <article class="data-handling-card">
+          <span class="data-handling-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="4" y="10" width="16" height="11" rx="2"></rect>
+              <path d="M8 10V7a4 4 0 018 0v3"></path>
+              <circle cx="12" cy="15.5" r="1"></circle>
+            </svg>
+          </span>
+          <h3>Your Work Remains Confidential</h3>
+          <p>Your supplier quotations and generated analysis belong to your organisation. Authorised Adora Innovations administrators and authenticators cannot view your confidential documents or work.</p>
+        </article>
+        <article class="data-handling-card">
+          <span class="data-handling-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 3h9l3 3v15H6z"></path>
+              <path d="M15 3v4h4M9 12h6M9 16h6"></path>
+              <path d="M9 8h2"></path>
+            </svg>
+          </span>
+          <h3>NDA Available on Request</h3>
+          <p>You can request a Non-Disclosure Agreement before beginning a Nerqovia pilot evaluation.</p>
+        </article>
+      </div>
+      <div class="data-handling-actions">
+        <a class="btn" href="mailto:esther@adorainnovations.com?subject=NDA%20and%20data-handling%20enquiry">Discuss NDA and Data Handling</a>
+        <a class="btn-ghost" href="privacy-notice.html">Read the Full Privacy Notice</a>
+      </div>
     </div>
   </section>
 
@@ -321,7 +443,7 @@
             <p>No. Nerqovia supports the evaluation process. Your procurement team remains responsible for assessing the findings, applying company requirements and making the final supplier decision.</p>
           </div>
         </details>
-        <details class="faq-item">
+        <details class="faq-item" id="data-handling-faq">
           <summary>How does Nerqovia handle confidential supplier quotations?<span class="faq-icon" aria-hidden="true">+</span></summary>
           <div class="faq-answer">
             <p>Supplier quotations may contain sensitive commercial information. Before using real company documents, customers should understand the applicable data-handling, access and retention arrangements. Pilot evaluations should use agreed documents and appropriate permissions. Contact us for the current data-handling details.</p>
@@ -347,9 +469,19 @@
   <section class="cta" id="pilot">
     <div class="wrap cta-grid">
       <div class="cta-copy">
-        <h2>Request a Nerqovia Pilot Evaluation</h2>
-        <p>We are inviting a small number of businesses to evaluate Nerqovia using relevant supplier quotation scenarios and provide feedback as we refine the product.</p>
-        <p class="privacy-note">Please do not submit confidential supplier quotations through this form. We can discuss appropriate permissions and data-handling arrangements before an evaluation.</p>
+        <h2>Let's Start a Conversation</h2>
+        <p>Are you interested in evaluating Nerqovia, exploring a partnership or learning more about Adora Innovations? We'd be glad to hear from you.</p>
+        <p class="privacy-note">Please do not submit confidential supplier quotations through this form. Secure document submission arrangements will be discussed before a pilot evaluation.</p>
+        <div class="contact-details" aria-label="Adora Innovations contact details">
+          <p><span>Website</span><a href="https://www.adorainnovations.com/">adorainnovations.com</a></p>
+          <p><span>Email</span><a href="mailto:esther@adorainnovations.com">esther@adorainnovations.com</a></p>
+          <p><span>WhatsApp</span><a href="tel:+2347026679120">07026679120</a></p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn-lg" href="mailto:esther@adorainnovations.com">Send an Email</a>
+          <a class="btn-ghost" href="https://wa.me/2347026679120" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+          <a class="btn-ghost" href="#pilot-evaluation-form">Request a Pilot Evaluation</a>
+        </div>
       </div>
 
       <div class="form-card">
@@ -388,7 +520,10 @@
             <span class="spinner" aria-hidden="true"></span>
           </button>
 
-          <p class="form-note">We&rsquo;ll use your details to follow up about a potential pilot evaluation.</p>
+          <p class="form-note">
+            By submitting this form, you agree that Adora Innovations may use your information to respond to your enquiry and discuss a Nerqovia pilot evaluation.
+            <a href="privacy-notice.html">Read our Privacy Notice</a>.
+          </p>
         </form>
 
         <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
